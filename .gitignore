@@ -1,1 +1,5 @@
 chave_privada*.pem
+
+# Chaves privadas e certificados gerados localmente (Exercício 12)
+exercicio12/chave_privada_tls.pem
+exercicio12/certificado_tls.pem
